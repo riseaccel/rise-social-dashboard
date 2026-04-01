@@ -1,0 +1,1533 @@
+{
+  "linkedin_daily": [
+    {
+      "date": "2025-12-24",
+      "impressions": 556.0,
+      "clicks": 211.0,
+      "reactions": 9.0,
+      "comments": 0.0,
+      "engagementRate": 0.39568345323741005
+    },
+    {
+      "date": "2025-12-25",
+      "impressions": 467.0,
+      "clicks": 101.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.22269807280513917
+    },
+    {
+      "date": "2025-12-26",
+      "impressions": 455.0,
+      "clicks": 51.0,
+      "reactions": 6.0,
+      "comments": 0.0,
+      "engagementRate": 0.12527472527472527
+    },
+    {
+      "date": "2025-12-27",
+      "impressions": 232.0,
+      "clicks": 38.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.16379310344827586
+    },
+    {
+      "date": "2025-12-28",
+      "impressions": 233.0,
+      "clicks": 43.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.1888412017167382
+    },
+    {
+      "date": "2025-12-29",
+      "impressions": 190.0,
+      "clicks": 27.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.14736842105263157
+    },
+    {
+      "date": "2025-12-30",
+      "impressions": 321.0,
+      "clicks": 29.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.09034267912772585
+    },
+    {
+      "date": "2025-12-31",
+      "impressions": 243.0,
+      "clicks": 82.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.345679012345679
+    },
+    {
+      "date": "2026-01-01",
+      "impressions": 352.0,
+      "clicks": 24.0,
+      "reactions": 4.0,
+      "comments": 0.0,
+      "engagementRate": 0.07954545454545454
+    },
+    {
+      "date": "2026-01-02",
+      "impressions": 252.0,
+      "clicks": 17.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.07142857142857142
+    },
+    {
+      "date": "2026-01-03",
+      "impressions": 172.0,
+      "clicks": 16.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.09302325581395349
+    },
+    {
+      "date": "2026-01-04",
+      "impressions": 209.0,
+      "clicks": 31.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.14832535885167464
+    },
+    {
+      "date": "2026-01-05",
+      "impressions": 402.0,
+      "clicks": 38.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.0945273631840796
+    },
+    {
+      "date": "2026-01-06",
+      "impressions": 391.0,
+      "clicks": 24.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.0639386189258312
+    },
+    {
+      "date": "2026-01-07",
+      "impressions": 223.0,
+      "clicks": 80.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.35874439461883406
+    },
+    {
+      "date": "2026-01-08",
+      "impressions": 156.0,
+      "clicks": 23.0,
+      "reactions": 4.0,
+      "comments": 0.0,
+      "engagementRate": 0.17307692307692307
+    },
+    {
+      "date": "2026-01-09",
+      "impressions": 179.0,
+      "clicks": 73.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.4245810055865922
+    },
+    {
+      "date": "2026-01-10",
+      "impressions": 147.0,
+      "clicks": 42.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.29931972789115646
+    },
+    {
+      "date": "2026-01-11",
+      "impressions": 124.0,
+      "clicks": 16.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.12903225806451613
+    },
+    {
+      "date": "2026-01-12",
+      "impressions": 241.0,
+      "clicks": 59.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.2572614107883817
+    },
+    {
+      "date": "2026-01-13",
+      "impressions": 192.0,
+      "clicks": 41.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.22395833333333334
+    },
+    {
+      "date": "2026-01-14",
+      "impressions": 165.0,
+      "clicks": 23.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.1393939393939394
+    },
+    {
+      "date": "2026-01-15",
+      "impressions": 150.0,
+      "clicks": 36.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.25333333333333335
+    },
+    {
+      "date": "2026-01-16",
+      "impressions": 1005.0,
+      "clicks": 65.0,
+      "reactions": 19.0,
+      "comments": 3.0,
+      "engagementRate": 0.08656716417910448
+    },
+    {
+      "date": "2026-01-17",
+      "impressions": 470.0,
+      "clicks": 37.0,
+      "reactions": 14.0,
+      "comments": 0.0,
+      "engagementRate": 0.10851063829787234
+    },
+    {
+      "date": "2026-01-18",
+      "impressions": 359.0,
+      "clicks": 109.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.31197771587743733
+    },
+    {
+      "date": "2026-01-19",
+      "impressions": 231.0,
+      "clicks": 35.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.1645021645021645
+    },
+    {
+      "date": "2026-01-20",
+      "impressions": 176.0,
+      "clicks": 5.0,
+      "reactions": 4.0,
+      "comments": 0.0,
+      "engagementRate": 0.05113636363636364
+    },
+    {
+      "date": "2026-01-21",
+      "impressions": 428.0,
+      "clicks": 51.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.12149532710280374
+    },
+    {
+      "date": "2026-01-22",
+      "impressions": 326.0,
+      "clicks": 13.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.049079754601226995
+    },
+    {
+      "date": "2026-01-23",
+      "impressions": 139.0,
+      "clicks": 5.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.050359712230215826
+    },
+    {
+      "date": "2026-01-24",
+      "impressions": 100.0,
+      "clicks": 2.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.02
+    },
+    {
+      "date": "2026-01-25",
+      "impressions": 153.0,
+      "clicks": 16.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.1111111111111111
+    },
+    {
+      "date": "2026-01-26",
+      "impressions": 255.0,
+      "clicks": 11.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.043137254901960784
+    },
+    {
+      "date": "2026-01-27",
+      "impressions": 216.0,
+      "clicks": 13.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.06481481481481481
+    },
+    {
+      "date": "2026-01-28",
+      "impressions": 235.0,
+      "clicks": 3.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.02127659574468085
+    },
+    {
+      "date": "2026-01-29",
+      "impressions": 189.0,
+      "clicks": 6.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.042328042328042326
+    },
+    {
+      "date": "2026-01-30",
+      "impressions": 105.0,
+      "clicks": 3.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.02857142857142857
+    },
+    {
+      "date": "2026-01-31",
+      "impressions": 124.0,
+      "clicks": 17.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.13709677419354838
+    },
+    {
+      "date": "2026-02-01",
+      "impressions": 103.0,
+      "clicks": 7.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.07766990291262135
+    },
+    {
+      "date": "2026-02-02",
+      "impressions": 302.0,
+      "clicks": 12.0,
+      "reactions": 7.0,
+      "comments": 3.0,
+      "engagementRate": 0.0728476821192053
+    },
+    {
+      "date": "2026-02-03",
+      "impressions": 228.0,
+      "clicks": 18.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.08771929824561403
+    },
+    {
+      "date": "2026-02-04",
+      "impressions": 216.0,
+      "clicks": 9.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.041666666666666664
+    },
+    {
+      "date": "2026-02-05",
+      "impressions": 285.0,
+      "clicks": 31.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.11228070175438597
+    },
+    {
+      "date": "2026-02-06",
+      "impressions": 92.0,
+      "clicks": 24.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.2608695652173913
+    },
+    {
+      "date": "2026-02-07",
+      "impressions": 45.0,
+      "clicks": 0.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.022222222222222223
+    },
+    {
+      "date": "2026-02-08",
+      "impressions": 40.0,
+      "clicks": 3.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.075
+    },
+    {
+      "date": "2026-02-09",
+      "impressions": 120.0,
+      "clicks": 4.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.041666666666666664
+    },
+    {
+      "date": "2026-02-10",
+      "impressions": 138.0,
+      "clicks": 4.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.043478260869565216
+    },
+    {
+      "date": "2026-02-11",
+      "impressions": 101.0,
+      "clicks": 2.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.039603960396039604
+    },
+    {
+      "date": "2026-02-12",
+      "impressions": 562.0,
+      "clicks": 49.0,
+      "reactions": 7.0,
+      "comments": 4.0,
+      "engagementRate": 0.10676156583629894
+    },
+    {
+      "date": "2026-02-13",
+      "impressions": 240.0,
+      "clicks": 10.0,
+      "reactions": 5.0,
+      "comments": 0.0,
+      "engagementRate": 0.0625
+    },
+    {
+      "date": "2026-02-14",
+      "impressions": 959.0,
+      "clicks": 70.0,
+      "reactions": 14.0,
+      "comments": 0.0,
+      "engagementRate": 0.0886339937434828
+    },
+    {
+      "date": "2026-02-15",
+      "impressions": 580.0,
+      "clicks": 37.0,
+      "reactions": 7.0,
+      "comments": 0.0,
+      "engagementRate": 0.07586206896551724
+    },
+    {
+      "date": "2026-02-16",
+      "impressions": 421.0,
+      "clicks": 13.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.035629453681710214
+    },
+    {
+      "date": "2026-02-17",
+      "impressions": 532.0,
+      "clicks": 36.0,
+      "reactions": 8.0,
+      "comments": 0.0,
+      "engagementRate": 0.08270676691729323
+    },
+    {
+      "date": "2026-02-18",
+      "impressions": 384.0,
+      "clicks": 11.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.036458333333333336
+    },
+    {
+      "date": "2026-02-19",
+      "impressions": 350.0,
+      "clicks": 39.0,
+      "reactions": 1.0,
+      "comments": 0.0,
+      "engagementRate": 0.11428571428571428
+    },
+    {
+      "date": "2026-02-20",
+      "impressions": 794.0,
+      "clicks": 12.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.017632241813602016
+    },
+    {
+      "date": "2026-02-21",
+      "impressions": 222.0,
+      "clicks": 27.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.13513513513513514
+    },
+    {
+      "date": "2026-02-22",
+      "impressions": 158.0,
+      "clicks": 4.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.02531645569620253
+    },
+    {
+      "date": "2026-02-23",
+      "impressions": 210.0,
+      "clicks": 4.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.03333333333333333
+    },
+    {
+      "date": "2026-02-24",
+      "impressions": 828.0,
+      "clicks": 25.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.033816425120772944
+    },
+    {
+      "date": "2026-02-25",
+      "impressions": 248.0,
+      "clicks": 8.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.03225806451612903
+    },
+    {
+      "date": "2026-02-26",
+      "impressions": 231.0,
+      "clicks": 7.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.030303030303030304
+    },
+    {
+      "date": "2026-02-27",
+      "impressions": 164.0,
+      "clicks": 3.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.018292682926829267
+    },
+    {
+      "date": "2026-02-28",
+      "impressions": 46.0,
+      "clicks": 1.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.021739130434782608
+    },
+    {
+      "date": "2026-03-01",
+      "impressions": 134.0,
+      "clicks": 9.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.06716417910447761
+    },
+    {
+      "date": "2026-03-02",
+      "impressions": 146.0,
+      "clicks": 1.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.00684931506849315
+    },
+    {
+      "date": "2026-03-03",
+      "impressions": 44.0,
+      "clicks": 15.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.3409090909090909
+    },
+    {
+      "date": "2026-03-04",
+      "impressions": 166.0,
+      "clicks": 2.0,
+      "reactions": 0.0,
+      "comments": 4.0,
+      "engagementRate": 0.03614457831325301
+    },
+    {
+      "date": "2026-03-05",
+      "impressions": 111.0,
+      "clicks": 19.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.17117117117117117
+    },
+    {
+      "date": "2026-03-06",
+      "impressions": 239.0,
+      "clicks": 47.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.20502092050209206
+    },
+    {
+      "date": "2026-03-07",
+      "impressions": 172.0,
+      "clicks": 6.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.03488372093023256
+    },
+    {
+      "date": "2026-03-08",
+      "impressions": 123.0,
+      "clicks": 10.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.08130081300813008
+    },
+    {
+      "date": "2026-03-09",
+      "impressions": 210.0,
+      "clicks": 17.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.08095238095238096
+    },
+    {
+      "date": "2026-03-10",
+      "impressions": 253.0,
+      "clicks": 35.0,
+      "reactions": 0.0,
+      "comments": 0.0,
+      "engagementRate": 0.1383399209486166
+    },
+    {
+      "date": "2026-03-11",
+      "impressions": 917.0,
+      "clicks": 104.0,
+      "reactions": 10.0,
+      "comments": 0.0,
+      "engagementRate": 0.12431842966194111
+    },
+    {
+      "date": "2026-03-12",
+      "impressions": 495.0,
+      "clicks": 42.0,
+      "reactions": 5.0,
+      "comments": 0.0,
+      "engagementRate": 0.09494949494949495
+    },
+    {
+      "date": "2026-03-13",
+      "impressions": 1162.0,
+      "clicks": 119.0,
+      "reactions": 31.0,
+      "comments": 1.0,
+      "engagementRate": 0.12994836488812392
+    },
+    {
+      "date": "2026-03-14",
+      "impressions": 304.0,
+      "clicks": 14.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.05592105263157895
+    },
+    {
+      "date": "2026-03-15",
+      "impressions": 150.0,
+      "clicks": 17.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.12666666666666668
+    },
+    {
+      "date": "2026-03-16",
+      "impressions": 1367.0,
+      "clicks": 72.0,
+      "reactions": 8.0,
+      "comments": 0.0,
+      "engagementRate": 0.058522311631309436
+    },
+    {
+      "date": "2026-03-17",
+      "impressions": 343.0,
+      "clicks": 20.0,
+      "reactions": 2.0,
+      "comments": 0.0,
+      "engagementRate": 0.0641399416909621
+    },
+    {
+      "date": "2026-03-18",
+      "impressions": 485.0,
+      "clicks": 38.0,
+      "reactions": 2.0,
+      "comments": 1.0,
+      "engagementRate": 0.08453608247422681
+    },
+    {
+      "date": "2026-03-19",
+      "impressions": 625.0,
+      "clicks": 118.0,
+      "reactions": 17.0,
+      "comments": 0.0,
+      "engagementRate": 0.216
+    },
+    {
+      "date": "2026-03-20",
+      "impressions": 536.0,
+      "clicks": 92.0,
+      "reactions": 5.0,
+      "comments": 0.0,
+      "engagementRate": 0.18097014925373134
+    },
+    {
+      "date": "2026-03-21",
+      "impressions": 433.0,
+      "clicks": 119.0,
+      "reactions": 6.0,
+      "comments": 0.0,
+      "engagementRate": 0.28868360277136257
+    },
+    {
+      "date": "2026-03-22",
+      "impressions": 241.0,
+      "clicks": 26.0,
+      "reactions": 3.0,
+      "comments": 0.0,
+      "engagementRate": 0.12033195020746888
+    },
+    {
+      "date": "2026-03-23",
+      "impressions": 395.0,
+      "clicks": 55.0,
+      "reactions": 8.0,
+      "comments": 0.0,
+      "engagementRate": 0.15949367088607594
+    }
+  ],
+  "linkedin_posts": [
+    {
+      "title": "🚀 RISE Partners with MIT to Bring MBA Students to Explore Pathways for Strengthening Thailand’s Health Innovation Ecosystem with the Siriraj Clinical Research Center, Faculty of Medicine Siriraj Hospital, Mahidol University\n\n18 March 2026 – RISE, Southeast Asia’s Leading Innovation Consulting Firm, led by Dr. Supachai Kid Parchariyanon, CEO and Co-Founder of RISE and Managing Partner of SeaX Ventures brought Rebecca Sostek, Audrey Atkinson, Megan Nilles and Arshiya Lal, 2nd year MBA candidates from the Massachusetts Institute of Technology (MIT) under the Action Learning Program to meet with Assoc. Prof. Dr. Pongsakorn Tantilipikorn, Director of the Siriraj Clinical Research Center (SiCRES), to exchange ideas and explore pathways for advancing Thailand’s health innovation ecosystem and strengthening the country’s potential to become the Southeast Asia Health Innovation Hub (SEA HI HUB).\n\nThe visit also included a tour of the Siriraj Clinical Research Center to better understand the role of clinical research centers as a key mechanism in driving research, clinical trials, and the translation of health innovations from laboratories and universities into real-world applications.\n\nRISE is committed to fostering innovation across every dimension of Thailand’s healthcare ecosystem, spanning the public sector, private sector, and academic institutions. We emphasize building international collaboration to strengthen Thailand’s competitiveness on the global economic stage, guided by our mission to help increase Thailand’s GDP by 1% while reducing global carbon dioxide emissions by 1%.\n\nLearn more about RISE at 👉 www.riseaccel.com\n\n#RISE #MIT #Health #Innovation #SEAHIHUB",
+      "link": "https://www.linkedin.com/feed/update/urn:li:activity:7440303640483094529",
+      "date": "2026-03-19",
+      "impressions": 1749.0,
+      "clicks": 413.0,
+      "likes": 38.0,
+      "comments": 0.0,
+      "reposts": 3.0,
+      "engagementRate": 0.2595768868923187
+    },
+    {
+      "title": "Proper Sorting Makes a Better Life—and a Healthier Planet! ♻️✨\n\nGlobal Recycling Day is observed annually on March 18th. Established by the Global Recycling Foundation in 2018, this day highlights the vital role of recycling in our future. It aims to recognize \"Recyclables\" as the world’s Seventh Resource 💎 a key driver in reducing carbon emissions and fostering a sustainable Circular Economy 🌱\n\nTo make recycling truly effective, it all starts with getting it \"Clean\"! 🚿✨\n✅ Rinse Before You Bin: For materials like glass and metal, always rinse off food residue before recycling.\n❌ Say No to Styrofoam: Items like foam containers or soiled paper coffee cups are general",
+      "link": "",
+      "date": "2026-03-18",
+      "impressions": 316.0,
+      "clicks": 8.0,
+      "likes": 0.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.025316456332802773
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-03-16",
+      "impressions": 1544.0,
+      "clicks": 68.0,
+      "likes": 6.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.04792746156454086
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-03-13",
+      "impressions": 544.0,
+      "clicks": 42.0,
+      "likes": 14.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.10294117778539658
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-03-13",
+      "impressions": 419.0,
+      "clicks": 10.0,
+      "likes": 6.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.03818615898489952
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-03-13",
+      "impressions": 960.0,
+      "clicks": 133.0,
+      "likes": 25.0,
+      "comments": 1.0,
+      "reposts": 0.0,
+      "engagementRate": 0.16562500596046448
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-03-11",
+      "impressions": 1504.0,
+      "clicks": 101.0,
+      "likes": 17.0,
+      "comments": 1.0,
+      "reposts": 0.0,
+      "engagementRate": 0.07912234216928482
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-03-06",
+      "impressions": 670.0,
+      "clicks": 119.0,
+      "likes": 2.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.18059702217578888
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-02-24",
+      "impressions": 1574.0,
+      "clicks": 33.0,
+      "likes": 3.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.02287166379392147
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-02-17",
+      "impressions": 761.0,
+      "clicks": 11.0,
+      "likes": 5.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.02102496661245823
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-02-14",
+      "impressions": 3451.0,
+      "clicks": 162.0,
+      "likes": 30.0,
+      "comments": 0.0,
+      "reposts": 1.0,
+      "engagementRate": 0.055925820022821426
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-02-12",
+      "impressions": 1321.0,
+      "clicks": 121.0,
+      "likes": 18.0,
+      "comments": 4.0,
+      "reposts": 0.0,
+      "engagementRate": 0.10825132578611374
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-02-02",
+      "impressions": 1193.0,
+      "clicks": 35.0,
+      "likes": 16.0,
+      "comments": 3.0,
+      "reposts": 2.0,
+      "engagementRate": 0.04694048687815666
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-01-22",
+      "impressions": 1198.0,
+      "clicks": 31.0,
+      "likes": 6.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.03088480792939663
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-01-16",
+      "impressions": 2850.0,
+      "clicks": 102.0,
+      "likes": 48.0,
+      "comments": 3.0,
+      "reposts": 0.0,
+      "engagementRate": 0.053684212267398834
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2026-01-01",
+      "impressions": 1080.0,
+      "clicks": 20.0,
+      "likes": 5.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.023148147389292717
+    },
+    {
+      "title": "",
+      "link": "",
+      "date": "2025-12-24",
+      "impressions": 1149.0,
+      "clicks": 34.0,
+      "likes": 9.0,
+      "comments": 0.0,
+      "reposts": 0.0,
+      "engagementRate": 0.03742384538054466
+    }
+  ],
+  "audience": {
+    "industry": [
+      {
+        "name": "ที่ปรึกษาด้านธุรกิจและบริการ",
+        "visits": 1207.0
+      },
+      {
+        "name": "บริการ IT และการให้คำปรึกษาด้าน IT",
+        "visits": 385.0
+      },
+      {
+        "name": "การศึกษา",
+        "visits": 357.0
+      },
+      {
+        "name": "โรงพยาบาลและการดูแลสุขภาพ",
+        "visits": 179.0
+      },
+      {
+        "name": "การวิจัยตลาด",
+        "visits": 96.0
+      },
+      {
+        "name": "เนื้อหาทางธุรกิจ",
+        "visits": 87.0
+      },
+      {
+        "name": "เทคโนโลยี สารสนเทศ และสื่อ",
+        "visits": 79.0
+      },
+      {
+        "name": "การวิจัยเทคโนโลยีชีวภาพ",
+        "visits": 69.0
+      },
+      {
+        "name": "การบินและสายการบิน",
+        "visits": 67.0
+      },
+      {
+        "name": "บริการการประชาสัมพันธ์และการสื่อสาร",
+        "visits": 66.0
+      },
+      {
+        "name": "การค้าปลีกเครื่องแต่งกายและแฟชั่น",
+        "visits": 53.0
+      },
+      {
+        "name": "การขนส่ง โลจิสติกส์ ซัพพลายเชนและการจัดเก็บ",
+        "visits": 43.0
+      },
+      {
+        "name": "บริการจัดงาน",
+        "visits": 40.0
+      },
+      {
+        "name": "บริการออกแบบ",
+        "visits": 38.0
+      },
+      {
+        "name": "การผลิตของใช้ เครื่องใช้ไฟฟ้า และอิเล็กทรอนิกส์",
+        "visits": 30.0
+      },
+      {
+        "name": "บริการด้านกฎหมาย",
+        "visits": 30.0
+      },
+      {
+        "name": "การผลิตอุปกรณ์ทางการแพทย์",
+        "visits": 27.0
+      },
+      {
+        "name": "การผลิตยา",
+        "visits": 26.0
+      },
+      {
+        "name": "บริการด้านสิ่งอำนวยความสะดวก",
+        "visits": 22.0
+      },
+      {
+        "name": "แพลตฟอร์ม Bus",
+        "visits": 21.0
+      },
+      {
+        "name": "บริการผู้บริโภค",
+        "visits": 18.0
+      },
+      {
+        "name": "บริการด้านวิศวกรรม",
+        "visits": 17.0
+      },
+      {
+        "name": "การค้าส่งผลิตภัณฑ์กระดาษ",
+        "visits": 17.0
+      },
+      {
+        "name": "การผลิตอุปกรณ์พลังงานทดแทน",
+        "visits": 16.0
+      },
+      {
+        "name": "สื่อและโทรคมนาคม",
+        "visits": 14.0
+      },
+      {
+        "name": "องค์กรพลเมืองและสังคม",
+        "visits": 13.0
+      },
+      {
+        "name": "การค้าปลีกอาหารและเครื่องดื่ม",
+        "visits": 13.0
+      },
+      {
+        "name": "คอมพิวเตอร์และการรักษาความปลอดภัยเครือข่าย",
+        "visits": 12.0
+      },
+      {
+        "name": "ผลิตภัณฑ์ซอฟต์แวร์รักษาความปลอดภัยข้อมูล",
+        "visits": 12.0
+      },
+      {
+        "name": "บริการด้านสุขภาพกายและสุขภาพจิตที่ดี",
+        "visits": 12.0
+      },
+      {
+        "name": "การค้าส่งอาหารและเครื่องดื่ม",
+        "visits": 9.0
+      },
+      {
+        "name": "โรงเรียนสอนภาษา",
+        "visits": 8.0
+      },
+      {
+        "name": "นักดนตรี",
+        "visits": 8.0
+      }
+    ],
+    "seniority": [
+      {
+        "name": "อาวุโส",
+        "visits": 1601.0
+      },
+      {
+        "name": "ประสบการณ์น้อย",
+        "visits": 1352.0
+      },
+      {
+        "name": "ผู้จัดการ",
+        "visits": 317.0
+      },
+      {
+        "name": "ผู้อำนวยการ",
+        "visits": 260.0
+      },
+      {
+        "name": "ฝึกงาน",
+        "visits": 129.0
+      },
+      {
+        "name": "เจ้าของกิจการ",
+        "visits": 111.0
+      },
+      {
+        "name": "รองประธาน",
+        "visits": 98.0
+      },
+      {
+        "name": "CXO",
+        "visits": 74.0
+      },
+      {
+        "name": "หุ้นส่วน",
+        "visits": 38.0
+      }
+    ],
+    "jobFunction": [
+      {
+        "name": "การพัฒนาธุรกิจ",
+        "visits": 757.0
+      },
+      {
+        "name": "ทรัพยากรบุคคล",
+        "visits": 326.0
+      },
+      {
+        "name": "สังคมและการบริการทางสังคม",
+        "visits": 283.0
+      },
+      {
+        "name": "ฝ่ายการปฏิบัติการ",
+        "visits": 255.0
+      },
+      {
+        "name": "ฝ่ายการขาย",
+        "visits": 245.0
+      },
+      {
+        "name": "การจัดการโปรแกรมและโปรเจค",
+        "visits": 218.0
+      },
+      {
+        "name": "การบริหาร",
+        "visits": 171.0
+      },
+      {
+        "name": "การศึกษา",
+        "visits": 155.0
+      },
+      {
+        "name": "การวิจัย",
+        "visits": 148.0
+      },
+      {
+        "name": "การเงิน",
+        "visits": 145.0
+      },
+      {
+        "name": "การตลาด",
+        "visits": 133.0
+      },
+      {
+        "name": "การให้คำปรึกษา",
+        "visits": 118.0
+      },
+      {
+        "name": "เทคโนโลยีสารสนเทศ",
+        "visits": 93.0
+      },
+      {
+        "name": "ฝ่ายการสนับสนุน",
+        "visits": 93.0
+      },
+      {
+        "name": "วิศวกรรม",
+        "visits": 84.0
+      },
+      {
+        "name": "สื่อและการสื่อสาร",
+        "visits": 80.0
+      },
+      {
+        "name": "การบริการด้านสุขภาพ",
+        "visits": 47.0
+      },
+      {
+        "name": "ศิลปะและการออกแบบ",
+        "visits": 47.0
+      },
+      {
+        "name": "การจัดการสินค้า",
+        "visits": 42.0
+      },
+      {
+        "name": "ผู้ประกอบการ",
+        "visits": 24.0
+      },
+      {
+        "name": "การทหารและการป้องกันประเทศ",
+        "visits": 0.0
+      }
+    ],
+    "location": [
+      {
+        "name": "เขตปริมณฑลกรุงเทพมหานคร, ประเทศไทย",
+        "visits": 6744.0
+      },
+      {
+        "name": "เขตมหานครนิวยอร์กซิตี",
+        "visits": 78.0
+      },
+      {
+        "name": "เขตมหานครบรัสเซลส์, เบลเยี่ยม",
+        "visits": 69.0
+      },
+      {
+        "name": "สิงคโปร์, สิงคโปร์",
+        "visits": 69.0
+      },
+      {
+        "name": "มหานครบอสตัน",
+        "visits": 60.0
+      },
+      {
+        "name": "ลอนดอน, สหราชอาณาจักร, สหราชอาณาจักร",
+        "visits": 56.0
+      },
+      {
+        "name": "เขตมหานครอุดรธานี, ประเทศไทย",
+        "visits": 53.0
+      },
+      {
+        "name": "เขตมหานครเดลี, อินเดีย",
+        "visits": 43.0
+      },
+      {
+        "name": "คลองหลวง, ประเทศไทย",
+        "visits": 43.0
+      },
+      {
+        "name": "เขตมหานครจาการ์ตา, อินโดนีเซีย",
+        "visits": 37.0
+      },
+      {
+        "name": "เขตมหานครเชียงราย, ประเทศไทย",
+        "visits": 32.0
+      },
+      {
+        "name": "กรุงเทพมหานครและปริมณฑล, ประเทศไทย",
+        "visits": 26.0
+      },
+      {
+        "name": "ย่านอ่าวซานฟรานซิสโก",
+        "visits": 25.0
+      },
+      {
+        "name": "เขตมหานครนครราชสีมา, ประเทศไทย",
+        "visits": 23.0
+      },
+      {
+        "name": "เขตมหานครบังคาลอร์, อินเดีย",
+        "visits": 23.0
+      },
+      {
+        "name": "เขตมหานครไฮเดอราบาด, อินเดีย",
+        "visits": 21.0
+      },
+      {
+        "name": "เขตมหานครพัทยา, ประเทศไทย",
+        "visits": 18.0
+      },
+      {
+        "name": "พื้นที่มหานครไรน์ เน็กคาร์, เยอรมนี",
+        "visits": 17.0
+      },
+      {
+        "name": "มหานครกัวลาลัมเปอร์, มาเลเซีย",
+        "visits": 16.0
+      },
+      {
+        "name": "เขตเกรทเตอร์ ซีแอตเทิล",
+        "visits": 15.0
+      },
+      {
+        "name": "เมืองหลวงปารีสและพื้นที่ใกล้เคียง, ฝรั่งเศส",
+        "visits": 14.0
+      },
+      {
+        "name": "ย่างกุ้ง, พม่า (เมียนมาร์)",
+        "visits": 13.0
+      },
+      {
+        "name": "เขตลาสเวกัส เมโทรโพลิทัน",
+        "visits": 12.0
+      },
+      {
+        "name": "มหานครเบอร์ลิน, เยอรมนี",
+        "visits": 12.0
+      },
+      {
+        "name": "เขตมหานครนครศรีธรรมราช, ประเทศไทย",
+        "visits": 12.0
+      },
+      {
+        "name": "เขตมหานครหาดใหญ่, ประเทศไทย",
+        "visits": 12.0
+      },
+      {
+        "name": "เขตมหานครภูเก็ต, ประเทศไทย",
+        "visits": 11.0
+      },
+      {
+        "name": "แมนเชสเตอร์, สหราชอาณาจักร, สหราชอาณาจักร",
+        "visits": 11.0
+      },
+      {
+        "name": "ไนโรบี, ประเทศเคนยา",
+        "visits": 10.0
+      },
+      {
+        "name": "ย่านเกรทเทอร์เมลเบิร์น, ออสเตรเลีย",
+        "visits": 10.0
+      },
+      {
+        "name": "เขตมหานครโฮจิมินห์, เวียดนาม",
+        "visits": 10.0
+      },
+      {
+        "name": "ปทุมธานี, ประเทศไทย",
+        "visits": 10.0
+      },
+      {
+        "name": "เขตมหานครโตเกียว, ญี่ปุ่น",
+        "visits": 9.0
+      },
+      {
+        "name": "ย่านวอชิงตันดีซี-บัลติมอร์",
+        "visits": 9.0
+      },
+      {
+        "name": "ภูมิภาคเกรทเตอร์ พิตต์สเบิร์ก",
+        "visits": 9.0
+      },
+      {
+        "name": "เขตนครหลวงฮานอย, เวียดนาม",
+        "visits": 9.0
+      },
+      {
+        "name": "เขตลอสแองเจลิส เมโทรโพลิทัน",
+        "visits": 9.0
+      },
+      {
+        "name": "พื้นที่มหานครมิลาน, อิตาลี",
+        "visits": 9.0
+      },
+      {
+        "name": "Varages, ฝรั่งเศส",
+        "visits": 8.0
+      },
+      {
+        "name": "เมืองเตกัล, อินโดนีเซีย",
+        "visits": 8.0
+      },
+      {
+        "name": "ย่านเกรทเทอร์บริสเบน, ออสเตรเลีย",
+        "visits": 8.0
+      },
+      {
+        "name": "มหานครลีดส์, สหราชอาณาจักร",
+        "visits": 8.0
+      }
+    ]
+  },
+  "fb_content_type_performance": {
+    "lastUpdated": "2026-03-30",
+    "source": "Facebook Insights export",
+    "published": [
+      {
+        "type": "Photo",
+        "typeTh": "รูปภาพ",
+        "count": 45
+      },
+      {
+        "type": "Reels",
+        "typeTh": "Reels",
+        "count": 16
+      },
+      {
+        "type": "Story",
+        "typeTh": "สตอรี่",
+        "count": 10
+      },
+      {
+        "type": "Link",
+        "typeTh": "ลิงก์",
+        "count": 2
+      }
+    ],
+    "views": [
+      {
+        "type": "Carousel",
+        "typeTh": "หลายรูปภาพ",
+        "value": 55304
+      },
+      {
+        "type": "Link",
+        "typeTh": "ลิงก์",
+        "value": 46217
+      },
+      {
+        "type": "Photo",
+        "typeTh": "รูปภาพ",
+        "value": 44702
+      },
+      {
+        "type": "Reels",
+        "typeTh": "Reels",
+        "value": 37042
+      },
+      {
+        "type": "Other",
+        "typeTh": "อื่นๆ",
+        "value": 2461
+      },
+      {
+        "type": "Story",
+        "typeTh": "สตอรี่",
+        "value": 2441
+      },
+      {
+        "type": "Text",
+        "typeTh": "ข้อความ",
+        "value": 193
+      }
+    ],
+    "interactions": [
+      {
+        "type": "Photo",
+        "typeTh": "รูปภาพ",
+        "value": 482
+      },
+      {
+        "type": "Carousel",
+        "typeTh": "หลายรูปภาพ",
+        "value": 352
+      },
+      {
+        "type": "Reels",
+        "typeTh": "Reels",
+        "value": 241
+      },
+      {
+        "type": "Link",
+        "typeTh": "ลิงก์",
+        "value": 205
+      },
+      {
+        "type": "Story",
+        "typeTh": "สตอรี่",
+        "value": 22
+      },
+      {
+        "type": "Other",
+        "typeTh": "อื่นๆ",
+        "value": 13
+      }
+    ]
+  },
+  "fb_ads": {
+    "lastUpdated": "2026-03-30",
+    "dateRange": {
+      "from": "2026-03-01",
+      "to": "2026-03-30"
+    },
+    "source": "Facebook Ads Manager",
+    "campaigns": [
+      {
+        "type": "Promoted Post",
+        "typeTh": "โพสต์บน Facebook ที่โปรโมท",
+        "date": "2026-03-26",
+        "status": "active",
+        "statusTh": "กำลังใช้งาน",
+        "objective": "Post Engagement",
+        "objectiveTh": "การมีส่วนร่วมกับโพสต์",
+        "description": "ทางรอดของไทย...",
+        "views": 8473,
+        "reach": 3756,
+        "results": 260,
+        "resultType": "Post Engagements",
+        "spend": 498.26,
+        "dailyBudget": 150.0,
+        "currency": "THB"
+      },
+      {
+        "type": "Promoted Post",
+        "typeTh": "โพสต์บน Facebook ที่โปรโมท",
+        "date": "2026-03-18",
+        "status": "ended",
+        "statusTh": "สิ้นสุดแล้ว",
+        "objective": "Post Engagement",
+        "objectiveTh": "การมีส่วนร่วมกับโพสต์",
+        "description": "เปิดศัพท์ที่ควรรู้...",
+        "views": 23731,
+        "reach": 5885,
+        "results": 301,
+        "resultType": "Post Engagements",
+        "spend": 746.81,
+        "dailyBudget": 150.0,
+        "currency": "THB"
+      },
+      {
+        "type": "Promoted Reels",
+        "typeTh": "คลิป Reels บน Facebook ที่โปรโมท",
+        "date": "2026-03-09",
+        "status": "ended",
+        "statusTh": "สิ้นสุดแล้ว",
+        "objective": "Video Views",
+        "objectiveTh": "การรับชมวิดีโอ",
+        "description": "ทำไมไทยถึงมีโอกาส...",
+        "views": 3284,
+        "reach": 1670,
+        "results": 530,
+        "resultType": "ThruPlay",
+        "spend": 215.34,
+        "dailyBudget": 150.0,
+        "currency": "THB"
+      },
+      {
+        "type": "Ad",
+        "typeTh": "โฆษณา",
+        "date": "2026-03-05",
+        "status": "ended",
+        "statusTh": "สิ้นสุดแล้ว",
+        "objective": "Website Traffic",
+        "objectiveTh": "ผู้เข้าชมเว็บไซต์",
+        "description": "เปิดศัพท์ที่ควรรู้...",
+        "views": 23672,
+        "reach": 5373,
+        "results": 118,
+        "resultType": "Landing Page Views",
+        "spend": 1044.96,
+        "dailyBudget": 150.0,
+        "currency": "THB"
+      },
+      {
+        "type": "Promoted Reels",
+        "typeTh": "คลิป Reels บน Facebook ที่โปรโมท",
+        "date": "2026-02-24",
+        "status": "ended",
+        "statusTh": "สิ้นสุดแล้ว",
+        "objective": "Video Views",
+        "objectiveTh": "การรับชมวิดีโอ",
+        "description": "Healthcare ทางสุด...",
+        "views": 889,
+        "reach": 556,
+        "results": 329,
+        "resultType": "ThruPlay",
+        "spend": 61.54,
+        "dailyBudget": 100.0,
+        "currency": "THB"
+      }
+    ]
+  }
+}
